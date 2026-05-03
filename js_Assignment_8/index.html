@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>calculator
+        </title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js"></script>
+    </head>
+    <body>
+        
+  <div class="calculator">
+    <h1>Calculator</h1>
+    <div>
+  <input type="number" id="num1" placeholder="Enter Number">
+  </div>
+
+  
+<div>
+<button onclick="calculate('+')">+</button>
+<button onclick="calculate('-')">-</button>
+<button onclick="calculate('*')">*</button>
+<button onclick="calculate('%')">%</button>
+</div>
+<div>
+  <div>
+  <input type="number" id="numbers" placeholder="Enter Number">
+<select id="optn">
+  <option value="Square">Square</option>
+  <option value="cube" >Cube</option>
+</select>
+<button  onclick="calculatesq()">Finds</button>
+</div>
+</div>
+<h2>Result: <span id="result">0</span></h2>
+  </div>
+    </body>
+</html>
